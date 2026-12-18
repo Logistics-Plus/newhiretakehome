@@ -6,13 +6,13 @@
 
 * Install the .NET SDK (latest 10.x Version) https://dotnet.microsoft.com/en-us/download/dotnet/10.0
 
-* Install Visual Studio Code https://visualstudio.microsoft.com/
+* Trust the .NET HTTPS development certificate by running ```dotnet dev-certs https --trust``` in a terminal.
 
-* Accept the invitation to the OrderTestApi Repository on BitBucket (should be in your email; may require you to create a bitbucket account if you havent already).
+* Install Visual Studio Code https://code.visualstudio.com/
 
-* Go to the repository in bitbucket and click ```clone``` in the top right. click ```clone in VS Code```. this should open VS Code with a prompt on where to save it.
+* In VS Code, install the C# Dev Kit extension (extension ID ```ms-dotnettools.csdevkit```). This is what lets VS Code build and debug the project.
 
-* On Mac you will need to install an extension in VS Code with the extension ID ```Trottero.dotnetwatchattach```
+* Accept the invitation to the newhiretakehome repository on GitHub (should be in your email; may require you to create a GitHub account if you haven't already).
 
 * In VS Code, Hit ```F5``` to run the project or go to the ```Run and Debug``` side bar option and click the green play button near the top.
 
