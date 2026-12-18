@@ -4,8 +4,7 @@ using lp.Repositories;
 using lp.Store;
 using Microsoft.AspNetCore.Diagnostics;
 using Microsoft.EntityFrameworkCore;
-using Microsoft.OpenApi.Any;
-using Microsoft.OpenApi.Models;
+using Microsoft.OpenApi;
 using Swashbuckle.AspNetCore.SwaggerGen;
 using Microsoft.Extensions.Options;
 using Microsoft.AspNetCore.Mvc.ApiExplorer;
@@ -20,7 +19,7 @@ using (var db = new Context())
 }
 
 // Add services to the container.
-builder.Services.AddEntityFrameworkSqlite().AddDbContext<Context>();
+builder.Services.AddDbContext<Context>();
 builder.Services.AddScoped<IRepository<Order>, OrdersRepository>();
 builder.Services.AddScoped<IRepository<Product>, ProductsRepository>();
 

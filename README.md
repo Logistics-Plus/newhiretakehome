@@ -4,7 +4,7 @@
 
 * Install git https://git-scm.com/downloads
 
-* Install the .Net Core SDK (latest 6.x Version) https://dotnet.microsoft.com/en-us/download/dotnet/6.0
+* Install the .NET SDK (latest 10.x Version) https://dotnet.microsoft.com/en-us/download/dotnet/10.0
 
 * Install Visual Studio Code https://visualstudio.microsoft.com/
 
@@ -24,7 +24,7 @@ Implement *two* existing controllers that allow you to create and view orders an
 
 ### Hints
 
-* Use the documentation! https://learn.microsoft.com/en-us/aspnet/core/web-api/?view=aspnetcore-6.0
+* Use the documentation! https://learn.microsoft.com/en-us/aspnet/core/web-api/?view=aspnetcore-10.0
 
 * Make sure to look at the example (get products endpoint in the product controller) and the models provided to you
 
